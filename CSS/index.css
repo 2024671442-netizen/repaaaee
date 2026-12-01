@@ -1,0 +1,162 @@
+/* ==================================================
+   INDEX.CSS - CINEMATIC COVER PAGE (INDEX.HTML)
+   ================================================== */
+
+.cinematic-cover {
+    background-color: var(--poster-dark);
+    color: var(--white);
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+.poster-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px 40px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.poster-bg-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../images/background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.poster-header {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.poster-tag {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.poster-clock {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.poster-center {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex: 1;
+}
+
+.poster-giant-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1.06, 1.2);
+    font-family: 'Anton', 'Impact', sans-serif;
+    font-size: 21vw;
+    font-weight: 900;
+    color: var(--poster-red);
+    line-height: 0.8;
+    margin: 0;
+    z-index: 1;
+    pointer-events: none;
+    user-select: none;
+    white-space: nowrap;
+    text-transform: uppercase;
+    text-align: center;
+    width: 100%;
+    letter-spacing: -2px;
+}
+
+.poster-person-link {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: block;
+    text-decoration: none;
+    height: 88vh;
+    line-height: 0;
+    transition: transform 0.35s ease;
+    cursor: pointer;
+}
+
+.poster-person-img {
+    display: block;
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+    object-position: bottom center;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    filter: drop-shadow(0 15px 35px rgba(0, 0, 0, 0.6));
+}
+
+.poster-person-link:hover {
+    transform: translateX(-50%) scale(1.02);
+}
+
+.poster-footer {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    pointer-events: none;
+}
+
+.poster-footer-left p,
+.poster-footer-right p {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.5;
+}
+
+.poster-footer-right {
+    text-align: right;
+}
+
+/* ==================================================
+   RESPONSIVE DESIGN (INDEX.HTML)
+   ================================================== */
+@media (max-width: 768px) {
+    .poster-wrapper { padding: 20px; }
+    .poster-person-link { height: 75vh; }
+    .poster-footer { flex-direction: column; gap: 10px; align-items: center; text-align: center; }
+}

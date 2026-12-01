@@ -1,0 +1,782 @@
+/* ==================================================
+   FAMILY.CSS - FAMILY PAGE (FAMILY.HTML)
+   ================================================== */
+
+/* ==================================================
+   SHARED INNER CONTAINER FOR BOXED FAMILY SECTIONS
+   ================================================== */
+.family-full-inner,
+.scrapbook-full-inner {
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+    z-index: 4;
+}
+
+/* ==================================================
+   1. KATIE LAWSON POSTER STYLE (BOXED BURGUNDY CARD)
+   ================================================== */
+.family-katie-section {
+    position: relative;
+    width: min(var(--page-width), 90%);
+    margin: 35px auto 0;
+    padding: 36px 40px 48px !important;
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, #4a020d 0%, #7a0016 50%, #2d0008 100%);
+    border: 3px solid var(--poster-red);
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.85), 0 0 35px rgba(255, 42, 66, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.family-katie-section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9), 0 0 45px rgba(255, 42, 66, 0.55);
+}
+
+.family-poster-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    color: #0f0e13;
+    padding: 10px 24px;
+    border-radius: 999px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin-bottom: 36px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.family-katie-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 38px;
+    position: relative;
+    z-index: 2;
+}
+
+.family-photo-wrapper {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+}
+
+.notebook-grid-paper {
+    position: absolute;
+    top: -12px;
+    left: 16px;
+    width: 300px;
+    height: 390px;
+    background-color: #f7f4eb;
+    background-image: 
+        linear-gradient(rgba(200, 195, 180, 0.5) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200, 195, 180, 0.5) 1px, transparent 1px);
+    background-size: 16px 16px;
+    border-radius: 6px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    transform: rotate(-4deg);
+    z-index: 1;
+    border: 1px solid #d8d2c4;
+}
+
+.binder-holes {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: absolute;
+    left: 8px;
+    top: 20px;
+}
+
+.binder-holes span {
+    width: 12px;
+    height: 12px;
+    background-color: #2d0008;
+    border-radius: 50%;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.6);
+}
+
+.family-katie-frame {
+    position: relative;
+    z-index: 3;
+    background-color: #638dae;
+    padding: 14px 14px 20px 14px;
+    border-radius: 6px;
+    width: 295px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+    transition: transform 0.3s ease;
+}
+
+.family-katie-frame:hover {
+    transform: scale(1.04) rotate(0deg);
+}
+
+.family-frame-img-box {
+    width: 100%;
+    height: 290px;
+    overflow: hidden;
+    border-radius: 4px;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    background-color: #000;
+}
+
+.family-frame-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.fragile-sticker-tag {
+    position: absolute;
+    top: -18px;
+    right: -15px;
+    background-color: #274974;
+    color: #ffffff;
+    padding: 8px 18px;
+    border-radius: 8px;
+    transform: rotate(12deg);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+    z-index: 5;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.fragile-sticker-tag span {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+}
+
+.sticker-border-gif {
+    position: absolute;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.fish-top-left {
+    top: -28px;
+    left: -28px;
+}
+
+.cat-bottom-right {
+    bottom: -22px;
+    right: -28px;
+}
+
+.sticker-border-gif img {
+    width: 72px;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.6));
+    transition: transform 0.3s ease;
+}
+
+.family-katie-frame:hover .fish-top-left img {
+    transform: scale(1.15) rotate(-10deg);
+}
+
+.family-katie-frame:hover .cat-bottom-right img {
+    transform: scale(1.15) rotate(10deg);
+}
+
+.family-frame-name {
+    margin-top: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+    line-height: 1;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.family-content-wrapper {
+    flex: 1.25;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.family-chunky-title-block {
+    margin-bottom: 22px;
+}
+
+.chunky-outlined-title {
+    font-family: 'Poppins', 'Anton', sans-serif;
+    font-size: 4.5rem;
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 0.95;
+    margin: 6px 0 0 0;
+    letter-spacing: -2px;
+    text-transform: lowercase;
+    -webkit-text-stroke: 4px #638dae;
+    text-shadow: 
+        4px 4px 0px #274974,
+        0 10px 25px rgba(0, 0, 0, 0.7);
+}
+
+.family-desc-text-box {
+    background-color: rgba(15, 14, 19, 0.85);
+    border-left: 5px solid var(--white);
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.family-desc-text-box p {
+    margin: 0 0 14px 0;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.65;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.family-desc-text-box p:last-child {
+    margin-bottom: 0;
+    color: #e6dcd3;
+}
+
+/* ==================================================
+   2. FAMILY OVERVIEW SECTION (BOXED PRECIOUS GATHERINGS)
+   ================================================== */
+.family-overview-section {
+    position: relative;
+    width: min(var(--page-width), 90%);
+    margin: 40px auto 0;
+    padding: 46px 40px !important;
+    border-radius: var(--radius);
+    background-color: var(--card-dark);
+    border: 3px solid var(--poster-red);
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.85), 0 0 30px rgba(255, 42, 66, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.family-overview-section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9), 0 0 40px rgba(255, 42, 66, 0.5);
+}
+
+.overview-collage-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 1.15fr;
+    gap: 38px 46px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.overview-grid-item {
+    position: relative;
+}
+
+.overview-photo-wrapper-left {
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.overview-ripped-paper {
+    position: absolute;
+    top: -16px;
+    left: -12px;
+    width: 92%;
+    height: 108%;
+    background-color: #f7f4eb;
+    background-image: 
+        linear-gradient(rgba(200, 195, 180, 0.5) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200, 195, 180, 0.5) 1px, transparent 1px);
+    background-size: 16px 16px;
+    border-radius: 4px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    transform: rotate(-3deg);
+    z-index: 1;
+    border: 1px solid #d8d2c4;
+}
+
+.binder-holes-horiz {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    position: absolute;
+    left: 8px;
+    top: 15px;
+}
+
+.binder-holes-horiz span {
+    width: 10px;
+    height: 10px;
+    background-color: #181620;
+    border-radius: 50%;
+}
+
+.overview-frame {
+    position: relative;
+    z-index: 3;
+    background-color: var(--card-dark);
+    border: 4px solid var(--poster-red);
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+.overview-frame:hover {
+    transform: scale(1.03);
+}
+
+.overview-img-box {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #000;
+}
+
+.overview-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.overview-frame-caption {
+    margin-top: 10px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: var(--white);
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.lipstick-top-left {
+    top: -30px;
+    left: -24px;
+}
+
+.lipstick-top-left img {
+    width: 95px;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.6));
+    transition: transform 0.3s ease;
+}
+
+.duck-bottom-right {
+    bottom: -24px;
+    right: -22px;
+}
+
+.duck-bottom-right img {
+    width: 100px;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.7));
+    transition: transform 0.3s ease;
+}
+
+.overview-frame:hover .lipstick-top-left img {
+    transform: scale(1.15) rotate(-10deg);
+}
+
+.overview-frame:hover .duck-bottom-right img {
+    transform: scale(1.15) rotate(10deg);
+}
+
+.tape-sticker-tag {
+    position: absolute;
+    bottom: -18px;
+    right: 22px;
+    background-color: #ffffff;
+    border: 2px solid var(--poster-red);
+    padding: 5px 16px;
+    border-radius: 6px;
+    transform: rotate(-5deg);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    z-index: 5;
+}
+
+.tape-sticker-tag span {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 900;
+    color: var(--poster-red);
+    letter-spacing: 1px;
+}
+
+.overview-chunky-title-block {
+    padding-left: 6px;
+}
+
+.chunky-outlined-title-red {
+    font-family: 'Poppins', 'Anton', sans-serif;
+    font-size: 4.3rem;
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 0.95;
+    margin: 8px 0 0 0;
+    letter-spacing: -2px;
+    text-transform: lowercase;
+    -webkit-text-stroke: 3px var(--poster-red);
+    text-shadow: 
+        4px 4px 0px var(--poster-burgundy),
+        0 10px 25px rgba(0, 0, 0, 0.7);
+}
+
+.overview-desc-block {
+    background: linear-gradient(135deg, rgba(32, 29, 43, 0.95) 0%, rgba(20, 18, 26, 0.95) 100%);
+    border-left: 5px solid var(--poster-red);
+    padding: 22px 24px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 42, 66, 0.25);
+    border-left-width: 5px;
+}
+
+.overview-icon-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.desc-icon {
+    font-size: 1.55rem;
+}
+
+.overview-icon-head h3 {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--poster-red);
+}
+
+.overview-desc-block p {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+/* ==================================================
+   3. FAMILY MEMBERS POLAROID COLLAGE SECTION
+   ================================================== */
+.family-members-scrapbook-section {
+    position: relative;
+    z-index: 2;
+    width: min(var(--page-width), 90%);
+    margin: 40px auto 0;
+    padding: 46px 34px 54px;
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, #4a020d 0%, #7a0016 50%, #2d0008 100%);
+    border: 3px solid var(--poster-red);
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.85),
+        0 0 38px rgba(255, 42, 66, 0.45);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.family-members-scrapbook-section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9), 0 0 45px rgba(255, 42, 66, 0.55);
+}
+
+.scrapbook-title-header {
+    text-align: center;
+    position: relative;
+    z-index: 5;
+    margin-bottom: 36px;
+}
+
+.scrapbook-sticker-title-wrap {
+    position: relative;
+    display: inline-block;
+    margin: 4px 0 0;
+}
+
+.scrapbook-sticker-title {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1.02;
+    letter-spacing: -2.2px;
+    text-transform: lowercase;
+    color: var(--poster-red);
+    -webkit-text-stroke: 10px #ffffff;
+    paint-order: stroke fill;
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.75));
+}
+
+.title-sparkle-pink {
+    position: absolute;
+    top: -15px;
+    left: 28%;
+    z-index: 4;
+    font-size: 2rem;
+    color: #ff9ebb;
+    -webkit-text-stroke: 1.5px #ffffff;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5));
+    pointer-events: none;
+}
+
+.title-glow-dot {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0) 72%);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.glow-1 {
+    bottom: 10px;
+    left: 21%;
+}
+
+.glow-2 {
+    top: 20px;
+    right: 22%;
+}
+
+.scrapbook-polaroid-row {
+    position: relative;
+    z-index: 4;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    align-items: center;
+    padding: 16px 12px 10px;
+}
+
+.scrapbook-polaroid-slot {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scrapbook-polaroid-card {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 10px 10px 16px 10px;
+    border-radius: 4px;
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.75);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.scrapbook-polaroid-card:hover {
+    transform: scale(1.06) rotate(0deg) !important;
+    z-index: 20 !important;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.9);
+}
+
+.rot-card-1 { transform: rotate(-4deg); }
+.rot-card-2 { transform: rotate(2.8deg); }
+.rot-card-3 { transform: rotate(-2.5deg); }
+.rot-card-4 { transform: rotate(3.2deg); }
+
+.scrapbook-photo-frame {
+    width: 100%;
+    height: 205px;
+    overflow: hidden;
+    background-color: #14121a;
+    border: 1px solid #e2e8f0;
+}
+
+.scrapbook-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.scrapbook-polaroid-label {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.scrapbook-polaroid-label h3 {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 900;
+    color: #0f0e13;
+    line-height: 1.2;
+}
+
+.scrapbook-polaroid-label span {
+    display: block;
+    margin-top: 3px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--poster-red);
+}
+
+.scrapbook-torn-grid-paper {
+    position: absolute;
+    top: -12px;
+    right: -10px;
+    width: 106%;
+    height: 110%;
+    z-index: 1;
+    background-color: #f7f4eb;
+    background-image:
+        linear-gradient(rgba(195, 190, 178, 0.55) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(195, 190, 178, 0.55) 1px, transparent 1px);
+    background-size: 14px 14px;
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.6);
+    clip-path: polygon(
+        0% 0%, 100% 0%, 100% 95%,
+        90% 98%, 80% 94%, 70% 99%, 60% 95%,
+        50% 99%, 40% 94%, 30% 98%, 20% 95%, 10% 99%, 0% 95%
+    );
+}
+
+.torn-grid-rings {
+    position: absolute;
+    top: 16px;
+    right: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.torn-grid-rings span {
+    width: 10px;
+    height: 6px;
+    background-color: #2d0008;
+    border-radius: 3px;
+}
+
+.scrapbook-gif-sticker {
+    position: absolute;
+    z-index: 12;
+    pointer-events: none;
+}
+
+.scrapbook-gif-sticker img {
+    width: 72px;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.7));
+}
+
+.gif-left {
+    top: 12px;
+    left: -26px;
+}
+
+.gif-top-right {
+    top: -24px;
+    right: -16px;
+}
+
+.gif-bottom-right {
+    bottom: -20px;
+    right: -22px;
+}
+
+.family-values-section {
+    margin-top: 45px;
+}
+
+/* ==================================================
+   HIGH CONTRAST MODE (FAMILY.HTML)
+   ================================================== */
+body.high-contrast .family-katie-section,
+body.high-contrast .family-overview-section,
+body.high-contrast .family-members-scrapbook-section {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-color: #000000 !important;
+}
+
+/* ==================================================
+   RESPONSIVE DESIGN (FAMILY.HTML)
+   ================================================== */
+@media (max-width: 1150px) {
+    .scrapbook-polaroid-row {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 900px) {
+    .family-katie-container,
+    .overview-collage-grid {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .scrapbook-polaroid-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px 20px;
+    }
+
+    .scrapbook-sticker-title {
+        font-size: 3rem;
+        -webkit-text-stroke: 8px #ffffff;
+    }
+
+    .chunky-outlined-title,
+    .chunky-outlined-title-red {
+        font-size: 3.5rem;
+    }
+
+    .family-photo-wrapper {
+        min-height: 360px;
+        margin-bottom: 15px;
+    }
+
+    .notebook-grid-paper {
+        width: 270px;
+        height: 350px;
+    }
+
+    .family-katie-frame {
+        width: 265px;
+    }
+
+    .family-frame-img-box {
+        height: 260px;
+    }
+
+    .family-poster-top-bar {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .scrapbook-polaroid-row {
+        grid-template-columns: 1fr;
+    }
+}
