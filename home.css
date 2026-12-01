@@ -1,0 +1,201 @@
+/* ==================================================
+   HOME.CSS - FULL-WIDTH BURGUNDY ARCHIVE & 4-PANEL MAP
+   ================================================== */
+
+#main-content {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Latar belakang merah burgundy memanjang penuh (full screen width tanpa border/kotak) */
+.home-archive-section {
+    width: 100%;
+    min-height: calc(100vh - 210px);
+    background: linear-gradient(135deg, #4a020d 0%, #7a0016 50%, #2d0008 100%);
+    border: none;
+    border-radius: 0;
+    margin: 0;
+    padding: 45px 5% 75px;
+    display: flex;
+    align-items: center;
+}
+
+/* Kandungan dalaman yang luas & kemas di tengah skrin */
+.home-archive-inner {
+    width: 100%;
+    max-width: 1380px;
+    margin: 0 auto;
+}
+
+/* Bar putih berbentuk pil di bahagian atas */
+.home-poster-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    color: #0f0e13;
+    padding: 11px 28px;
+    border-radius: 999px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin-bottom: 34px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* Tajuk besar fon Anton */
+.home-archive-header {
+    margin-bottom: 32px;
+}
+
+.home-giant-title {
+    font-family: 'Anton', 'Poppins', sans-serif;
+    font-size: clamp(2.8rem, 5.2vw, 4.5rem);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.05;
+    margin: 0;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+}
+
+/* Susunan 4 gambar luas & sama saiz secara default */
+.editorial-map-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+.editorial-map-item {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--white);
+    background-color: rgba(15, 14, 19, 0.8);
+    border: 2px solid rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+    padding: 14px;
+    cursor: pointer;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.45);
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.32s ease,
+                border-color 0.25s ease,
+                background-color 0.25s ease;
+}
+
+.editorial-img-box {
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: var(--card-dark);
+}
+
+.editorial-img-box img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+
+.editorial-caption-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 14px;
+    padding: 0 4px;
+}
+
+.editorial-label {
+    font-family: 'Anton', 'Poppins', sans-serif;
+    font-size: 1.4rem;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--white);
+    transition: color 0.25s ease;
+}
+
+.editorial-index {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--poster-red);
+    background-color: rgba(255, 42, 66, 0.14);
+    border: 1px solid rgba(255, 42, 66, 0.4);
+    padding: 2px 10px;
+    border-radius: 999px;
+}
+
+/* POP UP KE DEPAN HANYA BILA KURSOR SENTUH GAMBAR */
+.editorial-map-item:hover,
+.editorial-map-item:focus-visible {
+    transform: translateY(-16px) scale(1.07);
+    z-index: 20;
+    background-color: #0f0e13;
+    border-color: var(--poster-red);
+    box-shadow: 0 28px 50px rgba(0, 0, 0, 0.85), 0 0 28px rgba(255, 42, 66, 0.55);
+}
+
+.editorial-map-item:hover .editorial-img-box img {
+    transform: scale(1.04);
+}
+
+.editorial-map-item:hover .editorial-label {
+    color: var(--poster-red);
+}
+
+/* ==================================================
+   HIGH CONTRAST MODE (HOME.HTML)
+   ================================================== */
+body.high-contrast .home-archive-section,
+body.high-contrast .editorial-map-item {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-color: #000000 !important;
+}
+
+body.high-contrast .editorial-label {
+    color: #000000 !important;
+}
+
+/* ==================================================
+   RESPONSIVE DESIGN (TABLET & MOBILE)
+   ================================================== */
+@media (max-width: 960px) {
+    .editorial-map-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+
+    .editorial-img-box {
+        height: 320px;
+    }
+
+    .home-poster-top-bar {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 540px) {
+    .home-archive-section {
+        padding: 30px 5% 50px;
+    }
+
+    .editorial-map-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .editorial-img-box {
+        height: 350px;
+    }
+}
