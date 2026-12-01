@@ -1,0 +1,570 @@
+/* EDUCATION.CSS - EDUCATION PAGE */
+
+/* SECTION 1: ACADEMIC JOURNEY */
+.edu-collage-section {
+    position: relative;
+    background: linear-gradient(135deg, #4a020d 0%, #7a0016 50%, #2d0008 100%);
+    border: 3px solid var(--poster-red);
+    border-radius: var(--radius);
+    padding: 30px !important;
+    margin-top: 35px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.85), 0 0 35px rgba(255, 42, 66, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edu-collage-section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9), 0 0 45px rgba(255, 42, 66, 0.55);
+}
+
+.edu-poster-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    color: #0f0e13;
+    padding: 10px 24px;
+    border-radius: 999px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin-bottom: 35px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.edu-collage-container {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.edu-hero-collage-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.edu-title-block {
+    flex: 1.1;
+    display: flex;
+    flex-direction: column;
+}
+
+.edu-giant-title {
+    font-family: 'Anton', 'Poppins', sans-serif;
+    font-size: 4.8rem;
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.18;
+    margin: 0 0 22px 0;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+.edu-intro-desc-box {
+    background-color: rgba(15, 14, 19, 0.85);
+    border-left: 4px solid var(--white);
+    padding: 14px 18px;
+    border-radius: 8px;
+    max-width: 480px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.edu-intro-desc-box p {
+    margin: 0 0 6px 0;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.95rem;
+    color: var(--white);
+}
+
+.edu-intro-desc-box p:last-child {
+    margin-bottom: 0;
+    color: #d1c7bd;
+}
+
+.edu-polaroid-group {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 320px;
+}
+
+.butterfly-gif-container {
+    position: absolute;
+    top: 45%;
+    left: 48%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+    pointer-events: none;
+}
+
+.butterfly-gif {
+    width: 90px;
+    height: auto;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.7));
+}
+
+.edu-polaroid-card {
+    position: absolute;
+    background-color: #ffffff;
+    padding: 10px 10px 16px 10px;
+    border-radius: 4px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+    width: 210px;
+}
+
+.edu-polaroid-card:hover {
+    transform: scale(1.06) rotate(0deg) !important;
+    z-index: 10 !important;
+}
+
+.polaroid-rot-left {
+    left: 10px;
+    top: 10px;
+    transform: rotate(-7deg);
+    z-index: 2;
+}
+
+.polaroid-rot-right {
+    right: 10px;
+    bottom: 10px;
+    transform: rotate(6deg);
+    z-index: 3;
+}
+
+.polaroid-img-frame {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background-color: #eee;
+    border: 1px solid #ddd;
+}
+
+.polaroid-img-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.polaroid-caption {
+    margin: 10px 0 0 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #1a1721;
+    text-align: center;
+}
+
+.edu-table-card-wrapper {
+    background-color: rgba(15, 14, 19, 0.9);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.edu-table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--poster-red);
+}
+
+.edu-table-header h3 {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--white);
+}
+
+.badge-red {
+    background-color: var(--poster-red);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 900;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.table-responsive-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.edu-theme-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    border: 1px solid #5a1420;
+}
+
+.edu-theme-table caption {
+    display: none;
+}
+
+.edu-theme-table th,
+.edu-theme-table td {
+    border: 1px solid #5a1420;
+    padding: 16px 18px;
+}
+
+.edu-theme-table th[scope="col"] {
+    background-color: var(--poster-red);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 800;
+    border-color: var(--poster-red);
+}
+
+.edu-theme-table th[scope="row"] {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: var(--white);
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.edu-theme-table td {
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.95rem;
+    color: var(--white);
+}
+
+.edu-theme-table tbody tr:hover {
+    background-color: rgba(255, 42, 66, 0.15);
+}
+
+.period-pill {
+    background-color: #0f0e13;
+    border: 1px solid var(--border-dark);
+    color: var(--white);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: inline-block;
+}
+
+/* SECTION 2: KEY SUBJECTS */
+.courses-collage-section {
+    position: relative;
+    background-color: var(--poster-dark);
+    border: 3px solid var(--poster-red);
+    border-radius: var(--radius);
+    padding: 30px !important;
+    margin-top: 40px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.85), 0 0 30px rgba(255, 42, 66, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.courses-collage-section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9), 0 0 40px rgba(255, 42, 66, 0.5);
+}
+
+.courses-poster-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    color: #0f0e13;
+    padding: 10px 24px;
+    border-radius: 999px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin-bottom: 35px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.courses-collage-container {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.courses-hero-collage-row {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.courses-title-block {
+    flex: 1.15;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.courses-giant-title {
+    font-family: 'Anton', 'Poppins', sans-serif;
+    font-size: 4.8rem;
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.15;
+    margin: 0 0 16px 0;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+.courses-tag-line {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: var(--white);
+    letter-spacing: 0.5px;
+    line-height: 1.45;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+.courses-intro-desc-box {
+    background-color: var(--card-dark);
+    border-left: 4px solid var(--poster-red);
+    padding: 16px 20px;
+    border-radius: 8px;
+    max-width: 500px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.courses-intro-desc-box p {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.95rem;
+    color: var(--white);
+    line-height: 1.6;
+}
+
+.courses-polaroid-group {
+    flex: 1.05;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 380px;
+}
+
+.flower-sticker-top {
+    position: absolute;
+    top: -20px;
+    left: 38%;
+    transform: translateX(-50%);
+    z-index: 6;
+    pointer-events: none;
+}
+
+.sticker-gif-img {
+    width: 95px;
+    height: auto;
+    filter: drop-shadow(0 8px 16px rgba(0,0,0,0.65));
+}
+
+.flower-sticker-bottom {
+    position: absolute;
+    bottom: -15px;
+    left: 5px;
+    z-index: 6;
+    pointer-events: none;
+}
+
+.sticker-ribbon-img {
+    width: 100px;
+    height: auto;
+    filter: drop-shadow(0 8px 16px rgba(0,0,0,0.65));
+}
+
+.courses-moodboard-card {
+    position: absolute;
+    right: 0;
+    top: 10px;
+    width: 280px;
+    height: 330px;
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    z-index: 2;
+}
+
+.courses-moodboard-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.courses-polaroid-card {
+    position: absolute;
+    background-color: #ffffff;
+    padding: 10px 10px 16px 10px;
+    border-radius: 4px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.65);
+    transition: transform 0.3s ease;
+    width: 220px;
+}
+
+.polaroid-rot-slanted {
+    left: 20px;
+    bottom: 10px;
+    transform: rotate(-8deg);
+    z-index: 4;
+}
+
+.courses-polaroid-card:hover {
+    transform: scale(1.06) rotate(0deg) !important;
+    z-index: 10 !important;
+}
+
+.courses-table-card-wrapper {
+    background-color: var(--card-dark);
+    border: 2px solid var(--border-dark);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.courses-table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--poster-red);
+}
+
+.courses-table-header h3 {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--white);
+}
+
+.courses-theme-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    border: 1px solid #3b334a;
+}
+
+.courses-theme-table caption {
+    display: none;
+}
+
+.courses-theme-table th,
+.courses-theme-table td {
+    border: 1px solid #3b334a;
+    padding: 16px 18px;
+}
+
+.courses-theme-table th[scope="col"] {
+    background-color: var(--poster-red);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 800;
+    border-color: var(--poster-red);
+}
+
+.courses-theme-table th[scope="row"] {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: var(--white);
+    background-color: rgba(255, 255, 255, 0.02);
+    text-align: center;
+    width: 100px;
+}
+
+.courses-theme-table td {
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.95rem;
+    color: var(--white);
+}
+
+.courses-theme-table tbody tr:hover {
+    background-color: rgba(255, 42, 66, 0.08);
+}
+
+.code-pill {
+    display: inline-block;
+    background-color: var(--poster-red);
+    color: var(--white);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 900;
+}
+
+/* HIGH CONTRAST MODE */
+body.high-contrast .edu-collage-section,
+body.high-contrast .courses-collage-section,
+body.high-contrast .edu-table-card-wrapper,
+body.high-contrast .courses-table-card-wrapper {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-color: #000000 !important;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .edu-hero-collage-row,
+    .courses-hero-collage-row {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .edu-giant-title,
+    .courses-giant-title {
+        font-size: 3.6rem;
+    }
+
+    .edu-polaroid-group,
+    .courses-polaroid-group {
+        min-height: 220px;
+        margin-top: 15px;
+    }
+
+    .courses-moodboard-card {
+        width: 220px;
+        height: 260px;
+    }
+
+    .courses-polaroid-card {
+        width: 180px;
+    }
+
+    .sticker-gif-img {
+        width: 75px;
+    }
+
+    .sticker-ribbon-img {
+        width: 80px;
+    }
+
+    .edu-poster-top-bar,
+    .courses-poster-top-bar {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+}
